@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local data and generated outputs
+data/
+datasets/
+checkpoints/
+predictions/
+outputs/
+*.pt
+*.pth
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
